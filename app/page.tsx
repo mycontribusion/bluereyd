@@ -125,7 +125,7 @@ export default function Home() {
     {
       name: "4MyTeam",
       desc: "Manage patients and track discharges with smart search and sync.",
-      link: "https://4myteam.vercel.app/",
+      link: "https://hosnote.vercel.app/",
       logo: "/4myteam.png",
       tags: ["REAL-TIME SYNC", "TEAM REVIEWS"],
       images: [
@@ -393,7 +393,7 @@ export default function Home() {
               <h4 className="footer-heading">Clinical Tools</h4>
               <ul className="footer-links">
                 <li><Link href="https://calcfordocs.vercel.app">CalcForDocs</Link></li>
-                <li><Link href="https://4myteam.vercel.app">4MyTeam</Link></li>
+                <li><Link href="https://hosnote.vercel.app">4MyTeam</Link></li>
                 <li><Link href="https://hausaclerking.vercel.app">Hausa Clerking</Link></li>
               </ul>
             </div>
